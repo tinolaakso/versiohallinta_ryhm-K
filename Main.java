@@ -4,7 +4,7 @@ public class Main {
         
         System.out.println("Ryhmä K, github projekti! :)");
         System.out.println("Tekijät; Tino, Johannes, Teemu ja Katri");
+        System.out.println("Hyvää Joulua! Toivoo Johannes");
         
-
     }
 }
